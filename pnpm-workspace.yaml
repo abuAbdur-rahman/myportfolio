@@ -2,4 +2,7 @@ allowBuilds:
   core-js: set this to true or false
   esbuild: true
 overrides:
-  "dompurify@3": "3.5.1"
+  "proxy-addr": "^2.0.8"
+  "morgan": "^1.12.1"
+  "qs": "^6.16.0"
+  "dompurify": "3.5.1"
