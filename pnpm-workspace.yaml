@@ -1,3 +1,5 @@
 allowBuilds:
   core-js: set this to true or false
   esbuild: true
+overrides:
+  "dompurify@3": "3.5.1"
